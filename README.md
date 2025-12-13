@@ -11,6 +11,12 @@ An MCP (Model Context Protocol) server for querying Azure DevOps, with a fronten
 ![alt text](image-4.png)
 ![alt text](image-5.png)
 
+## 🎥 UI Demo
+
+Watch a quick demo of the Azure DevOps MCP server in action, creating and updating work items using natural language.
+
+[![Watch Demo](https://img.shields.io/badge/🎥_Watch_Demo-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/OjWEfAAoo_8)
+
 ## ✨ Features
 
 - **MCP Server**: Implements the Model Context Protocol, exposing 51 Azure DevOps tools as MCP tools.
